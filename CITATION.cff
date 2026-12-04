@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Punjab local business websites study (November 2026)"
+authors:
+  - name: "Geeks Crew"
+    website: "https://geekscrew.com"
+date-released: 2026-11-22
+license: CC-BY-4.0
+url: "https://geekscrew.com/blog/punjab-business-websites-study-2026"
+type: dataset
+keywords:
+  - Punjab
+  - India
+  - small business
+  - websites
+  - Google Maps
+  - local SEO
