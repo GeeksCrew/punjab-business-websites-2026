@@ -1,0 +1,9 @@
+check,count,base,pct,base_description
+Website failed for the visitor (no secure connection or blocked as unsafe or expired),17,60,28,websites opened
+No WhatsApp link on the home page,29,43,67,working websites
+No tap-to-call phone link,19,43,44,working websites
+No WhatsApp and no tap-to-call,15,43,35,working websites
+No business details in structured data (schema),25,43,58,working websites
+No Google Analytics or Tag Manager found,26,43,60,working websites
+No meta description,12,43,28,working websites
+Page took more than 3 seconds to be ready (broadband),15,42,36,working websites with a timing
